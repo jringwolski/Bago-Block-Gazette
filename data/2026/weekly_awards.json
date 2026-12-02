@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "completed_through_week": 11,
+  "completed_through_week": 12,
   "weeks": [
     {
       "week": 1,
@@ -264,6 +264,30 @@
       "escape_artist": {
         "team": "Daejon's Cut List",
         "margin": 4.58
+      }
+    },
+    {
+      "week": 12,
+      "nuclear_performance": {
+        "team": "Big Ol Tuddies",
+        "score": 144.62
+      },
+      "dumpster_fire": {
+        "team": "Witness",
+        "score": 105.26
+      },
+      "akow": {
+        "winner": "Ulm FC",
+        "victim": "Witness",
+        "margin": 33.86
+      },
+      "heartbreak": {
+        "team": "Scrote Squad",
+        "margin": 7.96
+      },
+      "escape_artist": {
+        "team": "Rob's Remarkable Team",
+        "margin": 7.96
       }
     }
   ]

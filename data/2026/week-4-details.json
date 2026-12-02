@@ -2,14 +2,14 @@
   "week": 4,
   "player_of_week": {
     "team": "Snack Dadddy",
-    "player": "Colston Loveland",
+    "player": "Bijan Robinson",
     "points": 0.0,
-    "lineupSlotId": 6,
+    "lineupSlotId": 2,
     "starter": true
   },
   "bench_player_of_week": {
     "team": "Snack Dadddy",
-    "player": "Bijan Robinson",
+    "player": "Cam Skattebo",
     "points": 0.0,
     "lineupSlotId": 20,
     "starter": false
@@ -20,16 +20,16 @@
       "bench_points": 0.0,
       "top_bench": {
         "team": "Snack Dadddy",
-        "player": "Bijan Robinson",
+        "player": "Cam Skattebo",
         "points": 0.0,
         "lineupSlotId": 20,
         "starter": false
       },
       "top_starter": {
         "team": "Snack Dadddy",
-        "player": "Colston Loveland",
+        "player": "Bijan Robinson",
         "points": 0.0,
-        "lineupSlotId": 6,
+        "lineupSlotId": 2,
         "starter": true
       }
     }
@@ -39,16 +39,16 @@
       "bench_points": 0.0,
       "top_bench": {
         "team": "Snack Dadddy",
-        "player": "Bijan Robinson",
+        "player": "Cam Skattebo",
         "points": 0.0,
         "lineupSlotId": 20,
         "starter": false
       },
       "top_starter": {
         "team": "Snack Dadddy",
-        "player": "Colston Loveland",
+        "player": "Bijan Robinson",
         "points": 0.0,
-        "lineupSlotId": 6,
+        "lineupSlotId": 2,
         "starter": true
       }
     },
@@ -73,7 +73,7 @@
       "bench_points": 0.0,
       "top_bench": {
         "team": "Witness",
-        "player": "J.K. Dobbins",
+        "player": "Parker Washington",
         "points": 0.0,
         "lineupSlotId": 20,
         "starter": false
@@ -107,7 +107,7 @@
       "bench_points": 0.0,
       "top_bench": {
         "team": "Tush Touching",
-        "player": "Kyle Pitts Sr.",
+        "player": "Courtland Sutton",
         "points": 0.0,
         "lineupSlotId": 20,
         "starter": false
@@ -141,14 +141,14 @@
       "bench_points": 0.0,
       "top_bench": {
         "team": "RBU",
-        "player": "Alec Pierce",
+        "player": "Jonathan Taylor",
         "points": 0.0,
-        "lineupSlotId": 21,
+        "lineupSlotId": 20,
         "starter": false
       },
       "top_starter": {
         "team": "RBU",
-        "player": "Jonathan Taylor",
+        "player": "Javonte Williams",
         "points": 0.0,
         "lineupSlotId": 2,
         "starter": true
@@ -158,7 +158,7 @@
       "bench_points": 0.0,
       "top_bench": {
         "team": "Kyle Strandberg",
-        "player": "Rico Dowdle",
+        "player": "DK Metcalf",
         "points": 0.0,
         "lineupSlotId": 20,
         "starter": false
@@ -209,9 +209,9 @@
       "bench_points": 0.0,
       "top_bench": {
         "team": "Daejon's Cut List",
-        "player": "Lamar Jackson",
+        "player": "Zay Flowers",
         "points": 0.0,
-        "lineupSlotId": 21,
+        "lineupSlotId": 20,
         "starter": false
       },
       "top_starter": {
@@ -226,7 +226,7 @@
       "bench_points": 0.0,
       "top_bench": {
         "team": "Rob's Remarkable Team",
-        "player": "Josh Jacobs",
+        "player": "Patrick Mahomes",
         "points": 0.0,
         "lineupSlotId": 20,
         "starter": false
@@ -245,8 +245,8 @@
       "team": "Snack Dadddy",
       "player": "Bijan Robinson",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 2,
+      "starter": true
     },
     {
       "team": "Snack Dadddy",
@@ -266,8 +266,8 @@
       "team": "Snack Dadddy",
       "player": "Cam Skattebo",
       "points": 0.0,
-      "lineupSlotId": 2,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Snack Dadddy",
@@ -348,7 +348,7 @@
     },
     {
       "team": "Snack Dadddy",
-      "player": "Seth McGowan",
+      "player": "Eli Raridon",
       "points": 0.0,
       "lineupSlotId": 20,
       "starter": false
@@ -399,8 +399,8 @@
       "team": "Big Ol Tuddies",
       "player": "Rachaad White",
       "points": 0.0,
-      "lineupSlotId": 23,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Big Ol Tuddies",
@@ -420,15 +420,15 @@
       "team": "Big Ol Tuddies",
       "player": "Zach Charbonnet",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 23,
+      "starter": true
     },
     {
       "team": "Big Ol Tuddies",
       "player": "Braelon Allen",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 23,
+      "starter": true
     },
     {
       "team": "Big Ol Tuddies",
@@ -448,22 +448,22 @@
       "team": "Big Ol Tuddies",
       "player": "Kayshon Boutte",
       "points": 0.0,
-      "lineupSlotId": 23,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Big Ol Tuddies",
       "player": "Elic Ayomanor",
       "points": 0.0,
-      "lineupSlotId": 4,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Big Ol Tuddies",
-      "player": "Dohnte Meyers",
+      "player": "Jack Bech",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 4,
+      "starter": true
     },
     {
       "team": "Witness",
@@ -490,7 +490,7 @@
       "team": "Witness",
       "player": "Ladd McConkey",
       "points": 0.0,
-      "lineupSlotId": 23,
+      "lineupSlotId": 4,
       "starter": true
     },
     {
@@ -504,8 +504,8 @@
       "team": "Witness",
       "player": "Parker Washington",
       "points": 0.0,
-      "lineupSlotId": 4,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Witness",
@@ -546,15 +546,15 @@
       "team": "Witness",
       "player": "Matthew Stafford",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 0,
+      "starter": true
     },
     {
       "team": "Witness",
       "player": "Tyler Allgeier",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 23,
+      "starter": true
     },
     {
       "team": "Witness",
@@ -565,17 +565,17 @@
     },
     {
       "team": "Witness",
-      "player": "Mike Gesicki",
+      "player": "Fernando Mendoza",
       "points": 0.0,
       "lineupSlotId": 20,
       "starter": false
     },
     {
       "team": "Witness",
-      "player": "Fernando Mendoza",
+      "player": "Sam Darnold",
       "points": 0.0,
-      "lineupSlotId": 0,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Scrote Squad",
@@ -644,15 +644,15 @@
       "team": "Scrote Squad",
       "player": "Dylan Sampson",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 23,
+      "starter": true
     },
     {
       "team": "Scrote Squad",
       "player": "Kalif Raymond",
       "points": 0.0,
-      "lineupSlotId": 23,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Scrote Squad",
@@ -665,8 +665,8 @@
       "team": "Scrote Squad",
       "player": "Treylon Burks",
       "points": 0.0,
-      "lineupSlotId": 4,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Scrote Squad",
@@ -679,8 +679,8 @@
       "team": "Scrote Squad",
       "player": "Mack Hollins",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 4,
+      "starter": true
     },
     {
       "team": "Scrote Squad",
@@ -721,15 +721,15 @@
       "team": "Tush Touching",
       "player": "Courtland Sutton",
       "points": 0.0,
-      "lineupSlotId": 4,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Tush Touching",
       "player": "Kyle Pitts Sr.",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 6,
+      "starter": true
     },
     {
       "team": "Tush Touching",
@@ -742,36 +742,36 @@
       "team": "Tush Touching",
       "player": "Dallas Goedert",
       "points": 0.0,
-      "lineupSlotId": 23,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Tush Touching",
       "player": "Jacory Croskey-Merritt",
       "points": 0.0,
-      "lineupSlotId": 21,
-      "starter": false
+      "lineupSlotId": 23,
+      "starter": true
     },
     {
       "team": "Tush Touching",
       "player": "Deebo Samuel Sr.",
       "points": 0.0,
-      "lineupSlotId": 23,
+      "lineupSlotId": 4,
       "starter": true
     },
     {
       "team": "Tush Touching",
       "player": "Tyjae Spears",
       "points": 0.0,
-      "lineupSlotId": 20,
+      "lineupSlotId": 21,
       "starter": false
     },
     {
       "team": "Tush Touching",
       "player": "Dalton Schultz",
       "points": 0.0,
-      "lineupSlotId": 6,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Tush Touching",
@@ -789,17 +789,17 @@
     },
     {
       "team": "Tush Touching",
-      "player": "Kyler Murray",
+      "player": "Devin Singletary",
       "points": 0.0,
       "lineupSlotId": 20,
       "starter": false
     },
     {
       "team": "Tush Touching",
-      "player": "Devin Singletary",
+      "player": "Brian Thomas Jr.",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 23,
+      "starter": true
     },
     {
       "team": "Ditka in a Box",
@@ -910,15 +910,15 @@
       "team": "RBU",
       "player": "Jonathan Taylor",
       "points": 0.0,
-      "lineupSlotId": 2,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "RBU",
       "player": "Brock Bowers",
       "points": 0.0,
-      "lineupSlotId": 6,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "RBU",
@@ -931,15 +931,15 @@
       "team": "RBU",
       "player": "Bhayshul Tuten",
       "points": 0.0,
-      "lineupSlotId": 23,
+      "lineupSlotId": 2,
       "starter": true
     },
     {
       "team": "RBU",
       "player": "Jadarian Price",
       "points": 0.0,
-      "lineupSlotId": 23,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "RBU",
@@ -971,21 +971,7 @@
     },
     {
       "team": "RBU",
-      "player": "Bo Nix",
-      "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
-    },
-    {
-      "team": "RBU",
       "player": "Kaelon Black",
-      "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
-    },
-    {
-      "team": "RBU",
-      "player": "Ja'Kobi Lane",
       "points": 0.0,
       "lineupSlotId": 20,
       "starter": false
@@ -1001,22 +987,36 @@
       "team": "RBU",
       "player": "Antonio Williams",
       "points": 0.0,
-      "lineupSlotId": 4,
+      "lineupSlotId": 20,
+      "starter": false
+    },
+    {
+      "team": "RBU",
+      "player": "Josh Cameron",
+      "points": 0.0,
+      "lineupSlotId": 23,
       "starter": true
     },
     {
       "team": "RBU",
-      "player": "Tre' Harris",
+      "player": "Chimere Dike",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 23,
+      "starter": true
     },
     {
       "team": "RBU",
-      "player": "Pat Freiermuth",
+      "player": "AJ Barner",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 6,
+      "starter": true
+    },
+    {
+      "team": "RBU",
+      "player": "Konata Mumpfield",
+      "points": 0.0,
+      "lineupSlotId": 4,
+      "starter": true
     },
     {
       "team": "Kyle Strandberg",
@@ -1050,8 +1050,8 @@
       "team": "Kyle Strandberg",
       "player": "DK Metcalf",
       "points": 0.0,
-      "lineupSlotId": 23,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Kyle Strandberg",
@@ -1085,8 +1085,8 @@
       "team": "Kyle Strandberg",
       "player": "T.J. Hockenson",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 23,
+      "starter": true
     },
     {
       "team": "Kyle Strandberg",
@@ -1188,13 +1188,6 @@
     },
     {
       "team": "Ulm FC",
-      "player": "Bryce Young",
-      "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
-    },
-    {
-      "team": "Ulm FC",
       "player": "Jonah Coleman",
       "points": 0.0,
       "lineupSlotId": 2,
@@ -1223,21 +1216,28 @@
     },
     {
       "team": "Ulm FC",
-      "player": "Pat Bryant",
+      "player": "Austin Ekeler",
       "points": 0.0,
       "lineupSlotId": 20,
       "starter": false
     },
     {
       "team": "Ulm FC",
-      "player": "Michael Mayer",
+      "player": "Will Shipley",
       "points": 0.0,
       "lineupSlotId": 20,
       "starter": false
     },
     {
       "team": "Ulm FC",
-      "player": "Emari Demercado",
+      "player": "Marvin Harrison Jr.",
+      "points": 0.0,
+      "lineupSlotId": 20,
+      "starter": false
+    },
+    {
+      "team": "Ulm FC",
+      "player": "Joe Milton III",
       "points": 0.0,
       "lineupSlotId": 20,
       "starter": false
@@ -1302,8 +1302,8 @@
       "team": "Ian's Impressive Team",
       "player": "Woody Marks",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 23,
+      "starter": true
     },
     {
       "team": "Ian's Impressive Team",
@@ -1335,16 +1335,16 @@
     },
     {
       "team": "Ian's Impressive Team",
-      "player": "Aaron Rodgers",
+      "player": "Keaton Mitchell",
       "points": 0.0,
-      "lineupSlotId": 0,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Ian's Impressive Team",
-      "player": "Keaton Mitchell",
+      "player": "Geno Smith",
       "points": 0.0,
-      "lineupSlotId": 23,
+      "lineupSlotId": 0,
       "starter": true
     },
     {
@@ -1365,8 +1365,8 @@
       "team": "Daejon's Cut List",
       "player": "Zay Flowers",
       "points": 0.0,
-      "lineupSlotId": 4,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Daejon's Cut List",
@@ -1449,8 +1449,8 @@
       "team": "Daejon's Cut List",
       "player": "Xavier Hutchinson",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 4,
+      "starter": true
     },
     {
       "team": "Daejon's Cut List",
@@ -1477,8 +1477,8 @@
       "team": "Rob's Remarkable Team",
       "player": "Josh Jacobs",
       "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
+      "lineupSlotId": 23,
+      "starter": true
     },
     {
       "team": "Rob's Remarkable Team",
@@ -1505,7 +1505,7 @@
       "team": "Rob's Remarkable Team",
       "player": "Stefon Diggs",
       "points": 0.0,
-      "lineupSlotId": 23,
+      "lineupSlotId": 4,
       "starter": true
     },
     {
@@ -1517,37 +1517,23 @@
     },
     {
       "team": "Rob's Remarkable Team",
-      "player": "Malik Washington",
+      "player": "Chris Rodriguez Jr.",
+      "points": 0.0,
+      "lineupSlotId": 23,
+      "starter": true
+    },
+    {
+      "team": "Rob's Remarkable Team",
+      "player": "Germie Bernard",
       "points": 0.0,
       "lineupSlotId": 4,
       "starter": true
     },
     {
       "team": "Rob's Remarkable Team",
-      "player": "Chris Rodriguez Jr.",
-      "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
-    },
-    {
-      "team": "Rob's Remarkable Team",
-      "player": "Germie Bernard",
-      "points": 0.0,
-      "lineupSlotId": 20,
-      "starter": false
-    },
-    {
-      "team": "Rob's Remarkable Team",
       "player": "Jeremiyah Love",
       "points": 0.0,
       "lineupSlotId": 21,
-      "starter": false
-    },
-    {
-      "team": "Rob's Remarkable Team",
-      "player": "Laquon Treadwell",
-      "points": 0.0,
-      "lineupSlotId": 20,
       "starter": false
     },
     {
@@ -1559,17 +1545,17 @@
     },
     {
       "team": "Rob's Remarkable Team",
-      "player": "Jauan Jennings",
+      "player": "Tre Tucker",
       "points": 0.0,
-      "lineupSlotId": 4,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     },
     {
       "team": "Rob's Remarkable Team",
-      "player": "Tre Tucker",
+      "player": "Brandon Aiyuk",
       "points": 0.0,
-      "lineupSlotId": 23,
-      "starter": true
+      "lineupSlotId": 20,
+      "starter": false
     }
   ]
 }

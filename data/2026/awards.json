@@ -1,27 +1,27 @@
 {
-  "week": 11,
+  "week": 12,
   "game_of_week": {
     "teams": [
-      "Daejon's Cut List",
-      "Ditka in a Box"
+      "Rob's Remarkable Team",
+      "Scrote Squad"
     ],
-    "margin": 4.58
+    "margin": 7.96
   },
   "ass_kicking": {
-    "winner": "Witness",
-    "victim": "Tush Touching",
-    "margin": 69.22
+    "winner": "Ulm FC",
+    "victim": "Witness",
+    "margin": 33.86
   },
   "high_score": {
-    "team": "Witness",
-    "score": 149.48
+    "team": "Big Ol Tuddies",
+    "score": 144.62
   },
   "low_score": {
-    "team": "Tush Touching",
-    "score": 80.26
+    "team": "Witness",
+    "score": 105.26
   },
   "heartbreaker": {
-    "team": "Ditka in a Box",
-    "margin": 4.58
+    "team": "Scrote Squad",
+    "margin": 7.96
   }
 }
