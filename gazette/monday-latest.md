@@ -1,53 +1,53 @@
 # THE MONDAY HANGOVER
 ### Sunday's damage is done. Monday night gets the last word.
 
-**Bago Block Gazette • Week 13 • December 02, 2026**
+**Bago Block Gazette • Week 13 • December 08, 2026**
 
 ## WHAT HAPPENED SUNDAY
 
-- **Kyle Strandberg 124.34 — Scrote Squad 82.03**
-- **Witness 124.23 — Rob's Remarkable Team 119.05**
-- **Ulm FC 124.12 — RBU 119.16**
-- **Daejon's Cut List 119.29 — Tush Touching 115.39**
-- **Snack Dadddy 115.75 — Ditka in a Box 100.02**
-- **Big Ol Tuddies 99.15 — Ian's Impressive Team 89.65**
+- **Big Ol Tuddies 141.42 — Ian's Impressive Team 103.86**
+- **Ditka in a Box 140.56 — Snack Dadddy 105.90**
+- **Kyle Strandberg 135.48 — Scrote Squad 119.84**
+- **Witness 129.84 — Rob's Remarkable Team 83.80**
+- **Daejon's Cut List 107.30 — Tush Touching 95.22**
+- **Ulm FC 100.02 — RBU 80.46**
 
 ## SCOREBOARD
 
-- **Tush Touching 115.39** at **Daejon's Cut List 119.29** — margin **3.90**
-- **RBU 119.16** at **Ulm FC 124.12** — margin **4.96**
-- **Witness 124.23** at **Rob's Remarkable Team 119.05** — margin **5.18**
-- **Big Ol Tuddies 99.15** at **Ian's Impressive Team 89.65** — margin **9.50**
-- **Snack Dadddy 115.75** at **Ditka in a Box 100.02** — margin **15.73**
-- **Scrote Squad 82.03** at **Kyle Strandberg 124.34** — margin **42.31**
+- **Tush Touching 95.22** at **Daejon's Cut List 107.30** — margin **12.08**
+- **Scrote Squad 119.84** at **Kyle Strandberg 135.48** — margin **15.64**
+- **RBU 80.46** at **Ulm FC 100.02** — margin **19.56**
+- **Snack Dadddy 105.90** at **Ditka in a Box 140.56** — margin **34.66**
+- **Big Ol Tuddies 141.42** at **Ian's Impressive Team 103.86** — margin **37.56**
+- **Witness 129.84** at **Rob's Remarkable Team 83.80** — margin **46.04**
 
 ## WHAT'S ON THE LINE TONIGHT
 
 **Eagles at Bears — 8:15 PM ET.** These are the fantasy starters still capable of moving the Bago Block scoreboard tonight.
 
-### Tush Touching 115.39 at Daejon's Cut List 119.29
+### Tush Touching 95.22 at Daejon's Cut List 107.30
 - **Tush Touching still has:** DeVonta Smith (PHI)
-- **Current gap:** 3.90. **Tush Touching** needs at least that much swing tonight.
+- **Current gap:** 12.08. **Tush Touching** needs at least that much swing tonight.
 
-### Witness 124.23 at Rob's Remarkable Team 119.05
-- **Witness still has:** Saquon Barkley (PHI)
-- **Current gap:** 5.18. **Rob's Remarkable Team** needs at least that much swing tonight.
+### Snack Dadddy 105.90 at Ditka in a Box 140.56
+- **Snack Dadddy still has:** Joe Milton III (PHI)
+- **Ditka in a Box still has:** Luther Burden III (CHI), Caleb Williams (CHI), Kyle Monangai (CHI)
+- **Current gap:** 34.66. **Snack Dadddy** needs at least that much swing tonight.
 
-### Big Ol Tuddies 99.15 at Ian's Impressive Team 89.65
+### Big Ol Tuddies 141.42 at Ian's Impressive Team 103.86
 - **Big Ol Tuddies still has:** Rome Odunze (CHI)
 - **Ian's Impressive Team still has:** D'Andre Swift (CHI)
-- **Current gap:** 9.50. **Ian's Impressive Team** needs at least that much swing tonight.
+- **Current gap:** 37.56. **Ian's Impressive Team** needs at least that much swing tonight.
 
-### Snack Dadddy 115.75 at Ditka in a Box 100.02
-- **Snack Dadddy still has:** Colston Loveland (CHI)
-- **Ditka in a Box still has:** Luther Burden III (CHI), Caleb Williams (CHI)
-- **Current gap:** 15.73. **Ditka in a Box** needs at least that much swing tonight.
+### Witness 129.84 at Rob's Remarkable Team 83.80
+- **Witness still has:** Saquon Barkley (PHI)
+- **Current gap:** 46.04. **Rob's Remarkable Team** needs at least that much swing tonight.
 
 ## MONDAY NIGHT SWEAT
 
-- **Tush Touching vs. Daejon's Cut List** — only **3.90** points apart.
-- **RBU vs. Ulm FC** — only **4.96** points apart.
-- **Witness vs. Rob's Remarkable Team** — only **5.18** points apart.
+- **Tush Touching vs. Daejon's Cut List** — only **12.08** points apart.
+- **Scrote Squad vs. Kyle Strandberg** — only **15.64** points apart.
+- **RBU vs. Ulm FC** — only **19.56** points apart.
 
 ## TOMORROW: THE VERDICT
 
