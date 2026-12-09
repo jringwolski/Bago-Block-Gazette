@@ -1,40 +1,40 @@
-# BIG OL TUDDIES DROPS 144.62
-*Bago Block Gazette — Week 12 • December 02, 2026*
+# BIG OL TUDDIES DROPS 143.42
+*Bago Block Gazette — Week 13 • December 09, 2026*
 
 ## Lead Story
 
-**Big Ol Tuddies** owns the Week 12 front page after posting a league-best **144.62 points**.
+**Big Ol Tuddies** owns the Week 13 front page after posting a league-best **143.42 points**.
 
-## Week 12 Scoreboard
+## Week 13 Scoreboard
 
-- **Big Ol Tuddies** 144.62 — Daejon's Cut List 133.20
-- **Ulm FC** 139.12 — Witness 105.26
-- **Tush Touching** 139.04 — RBU 126.82
-- **Ditka in a Box** 134.90 — Ian's Impressive Team 113.62
-- **Snack Dadddy** 133.44 — Kyle Strandberg 107.84
-- **Rob's Remarkable Team** 115.50 — Scrote Squad 107.54
+- **Big Ol Tuddies** 143.42 — Ian's Impressive Team 103.86
+- **Ditka in a Box** 140.56 — Snack Dadddy 105.90
+- **Kyle Strandberg** 139.18 — Scrote Squad 119.84
+- **Witness** 133.58 — Rob's Remarkable Team 83.80
+- **Daejon's Cut List** 110.70 — Tush Touching 95.22
+- **Ulm FC** 100.02 — RBU 85.26
 
 ## Weekly Hardware
 
-- **Game of the Week:** Scrote Squad 107.54 vs. Rob's Remarkable Team 115.50 — decided by **7.96**
-- **Ass-Kicking of the Week:** Ulm FC over Witness by **33.86**
-- **Heartbreaker:** Scrote Squad — lost by **7.96**
-- **High Score:** Big Ol Tuddies — **144.62**
+- **Game of the Week:** Ulm FC 100.02 vs. RBU 85.26 — decided by **14.76**
+- **Ass-Kicking of the Week:** Witness over Rob's Remarkable Team by **49.78**
+- **Heartbreaker:** RBU — lost by **14.76**
+- **High Score:** Big Ol Tuddies — **143.42**
 
 ## Standings
 
-1. **Rob's Remarkable Team** — 8-4 | 1513.02 PF
-2. **Daejon's Cut List** — 7-5 | 1558.00 PF
-3. **RBU** — 7-5 | 1555.60 PF
-4. **Kyle Strandberg** — 7-5 | 1539.64 PF
-5. **Ditka in a Box** — 7-5 | 1493.02 PF
-6. **Big Ol Tuddies** — 7-5 | 1372.26 PF
-7. **Ulm FC** — 7-5 | 1317.98 PF
-8. **Witness** — 6-6 | 1407.96 PF
-9. **Snack Dadddy** — 5-7 | 1400.40 PF
-10. **Ian's Impressive Team** — 4-8 | 1421.60 PF
-11. **Tush Touching** — 4-8 | 1211.12 PF
-12. **Scrote Squad** — 3-9 | 1304.00 PF
+1. **Kyle Strandberg** — 8-5 | 1678.82 PF
+2. **Daejon's Cut List** — 8-5 | 1668.70 PF
+3. **Ditka in a Box** — 8-5 | 1633.58 PF
+4. **Rob's Remarkable Team** — 8-5 | 1596.82 PF
+5. **Big Ol Tuddies** — 8-5 | 1515.68 PF
+6. **Ulm FC** — 8-5 | 1418.00 PF
+7. **RBU** — 7-6 | 1640.86 PF
+8. **Witness** — 7-6 | 1541.54 PF
+9. **Snack Dadddy** — 5-8 | 1506.30 PF
+10. **Ian's Impressive Team** — 4-9 | 1525.46 PF
+11. **Tush Touching** — 4-9 | 1306.34 PF
+12. **Scrote Squad** — 3-10 | 1423.84 PF
 
 ## Record Book
 

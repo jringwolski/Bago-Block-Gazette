@@ -1,81 +1,81 @@
 {
-  "week": 12,
+  "week": 13,
   "teams": {
     "Snack Dadddy": {
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "points_for": 1400.3999999999999
+      "points_for": 1506.3
     },
     "Big Ol Tuddies": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "points_for": 1372.2600000000002
+      "points_for": 1515.6800000000003
     },
     "Daejon's Cut List ": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "points_for": 1558.0
+      "points_for": 1668.7
     },
     "Tush Touching": {
       "wins": 4,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "points_for": 1211.12
+      "points_for": 1306.34
     },
     "Ian's Impressive Team": {
       "wins": 4,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "points_for": 1421.6
+      "points_for": 1525.4599999999998
     },
     "Kyle Strandberg": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "points_for": 1539.6399999999999
+      "points_for": 1678.82
     },
     "Rob's Remarkable Team": {
       "wins": 8,
-      "losses": 4,
-      "ties": 0,
-      "points_for": 1513.0200000000002
-    },
-    "Ditka in a Box ": {
-      "wins": 7,
       "losses": 5,
       "ties": 0,
-      "points_for": 1493.0200000000004
+      "points_for": 1596.8200000000002
+    },
+    "Ditka in a Box ": {
+      "wins": 8,
+      "losses": 5,
+      "ties": 0,
+      "points_for": 1633.5800000000004
     },
     "Witness": {
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
       "ties": 0,
-      "points_for": 1407.96
+      "points_for": 1541.54
     },
     "RBU": {
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "points_for": 1555.6
+      "points_for": 1640.86
     },
     "Ulm FC": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "points_for": 1317.98
+      "points_for": 1418.0
     },
     "Scrote Squad": {
       "wins": 3,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "points_for": 1304.0
+      "points_for": 1423.84
     }
   },
-  "closest": 7.959999999999994,
-  "largest_margin": 33.86,
-  "league_high": 144.62,
-  "league_low": 105.26
+  "closest": 14.759999999999991,
+  "largest_margin": 49.780000000000015,
+  "league_high": 143.42,
+  "league_low": 83.8
 }

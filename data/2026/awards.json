@@ -1,27 +1,27 @@
 {
-  "week": 12,
+  "week": 13,
   "game_of_week": {
     "teams": [
-      "Rob's Remarkable Team",
-      "Scrote Squad"
+      "Ulm FC",
+      "RBU"
     ],
-    "margin": 7.96
+    "margin": 14.76
   },
   "ass_kicking": {
-    "winner": "Ulm FC",
-    "victim": "Witness",
-    "margin": 33.86
+    "winner": "Witness",
+    "victim": "Rob's Remarkable Team",
+    "margin": 49.78
   },
   "high_score": {
     "team": "Big Ol Tuddies",
-    "score": 144.62
+    "score": 143.42
   },
   "low_score": {
-    "team": "Witness",
-    "score": 105.26
+    "team": "Rob's Remarkable Team",
+    "score": 83.8
   },
   "heartbreaker": {
-    "team": "Scrote Squad",
-    "margin": 7.96
+    "team": "RBU",
+    "margin": 14.76
   }
 }

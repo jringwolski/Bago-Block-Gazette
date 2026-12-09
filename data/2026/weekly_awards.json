@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "completed_through_week": 12,
+  "completed_through_week": 13,
   "weeks": [
     {
       "week": 1,
@@ -288,6 +288,30 @@
       "escape_artist": {
         "team": "Rob's Remarkable Team",
         "margin": 7.96
+      }
+    },
+    {
+      "week": 13,
+      "nuclear_performance": {
+        "team": "Big Ol Tuddies",
+        "score": 143.42
+      },
+      "dumpster_fire": {
+        "team": "Rob's Remarkable Team",
+        "score": 83.8
+      },
+      "akow": {
+        "winner": "Witness",
+        "victim": "Rob's Remarkable Team",
+        "margin": 49.78
+      },
+      "heartbreak": {
+        "team": "RBU",
+        "margin": 14.76
+      },
+      "escape_artist": {
+        "team": "Ulm FC",
+        "margin": 14.76
       }
     }
   ]
